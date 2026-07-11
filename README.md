@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi there 👋 I'm Srinivas Raj
 
-<!--
-**lsrinivas3122-rgb/lsrinivas3122-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cloud & DevOps Engineer
 
-Here are some ideas to get you started:
+I'm passionate about building scalable cloud infrastructure, automating deployments, and continuously learning modern DevOps technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎓 Master's in Computer Science
+- ☁️ Learning AWS, Docker, Kubernetes & Terraform
+- 🐧 Linux Enthusiast
+- 🔄 Passionate about CI/CD Automation
+- 📍 United States
+- 🌱 Currently improving my DevOps and Cloud Engineering skills every day
+
+---
+
+## 🛠️ Tech Stack
+
+### Cloud
+- AWS
+
+### DevOps
+- Docker
+- Kubernetes
+- Jenkins
+- Terraform
+- GitHub Actions
+
+### Programming
+- Python
+- Bash
+- SQL
+
+### Operating Systems
+- Linux (Ubuntu)
+- Windows
+
+### Version Control
+- Git
+- GitHub
+
+---
+
+## 📚 Currently Learning
+
+- Kubernetes
+- Terraform
+- AWS Services
+- CI/CD Pipelines
+- Shell Scripting
+- Linux Administration
+
+---
+
+## 🎯 2026 Goals
+
+- Build 10+ DevOps Projects
+- Earn AWS Solutions Architect Associate
+- Master Kubernetes
+- Build Production CI/CD Pipelines
+- Contribute to Open Source
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/lsrsarikonda
+- Email: lsrinivas3122@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
